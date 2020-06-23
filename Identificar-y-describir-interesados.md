@@ -4,6 +4,8 @@
 
 # Descripción de los interesados
 
-![I1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/interesado1.png)
+![I1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/interesado1.png) 
+
+![I2](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/interesado2.png)
 
 
