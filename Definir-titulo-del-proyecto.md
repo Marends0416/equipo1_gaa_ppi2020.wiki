@@ -11,3 +11,4 @@ Nuestro producto va a permitir consultar acerca de los diferentes materiales, mo
 Los desarrolladores del proyecto son: 
 * Maria Del Carmen Arends
 * Juliana Herrera
+* Jonathan Campuzano
