@@ -1,0 +1,1 @@
+![V1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/IMG-20200726-WA0001.jpg)![V2](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/IMG-20200726-WA0002.jpg)
