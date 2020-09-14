@@ -1,0 +1,1 @@
+![modelo entidad-relación](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/Diagrama_Modelo%20relacional.png)
