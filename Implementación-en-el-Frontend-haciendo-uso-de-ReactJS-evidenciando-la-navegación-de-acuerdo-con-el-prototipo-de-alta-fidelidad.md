@@ -1,0 +1,1 @@
+[Implementación en el Frontend evidenciando la navegación del prototipo de alta fidelidad](https://2hf6r.csb.app/)
