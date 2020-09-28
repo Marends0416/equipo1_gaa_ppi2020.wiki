@@ -1,1 +1,1 @@
-[Prototipo de baja fidelidad](https://marvelapp.com/prototype/b43b43d)
+[Prototipo de baja fidelidad]( https://marvelapp.com/122aj57e)
