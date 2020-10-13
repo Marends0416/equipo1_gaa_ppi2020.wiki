@@ -1,1 +1,1 @@
-![Modelo lógico de datos](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/Traduccion_Modelo%20Relacional.png)
+![Modelo lógico de datos](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/Traduccion_Modelo_relacional.png)
