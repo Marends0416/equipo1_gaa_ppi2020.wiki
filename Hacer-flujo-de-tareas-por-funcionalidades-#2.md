@@ -1,1 +1,3 @@
-![FlujoT1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo1.png)![FlujoT2](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo2.png)![FlujoT3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo3.png)![FlujoT4](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo4.png)![FlujoT5](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo5.png)
+![flujo1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo1.png)
+![flujo2](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo2.png)
+![flujo3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/flujo3.png)
