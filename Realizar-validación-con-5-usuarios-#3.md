@@ -1,1 +1,1 @@
-![validacion3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/botella.png)
+![validacion3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/valida3.png)![validacion3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/valida3-1.png)![validacion3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/valida3-2.png)
