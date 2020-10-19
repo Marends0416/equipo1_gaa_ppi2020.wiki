@@ -1,1 +1,4 @@
 [Prototipo de baja fidelidad]( https://marvelapp.com/122aj57e)
+
+
+![pro1](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro1.png)![pro2](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro2.png)![pro3](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro3.png)![pro4](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro4.png)![pro5](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro5.png)![pro6](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro6.png)![pro7](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro7.png)![pro8](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro8.png)![pro9](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro9.png)![pro10](https://github.com/Marends0416/equipo1_gaa_ppi2020/blob/master/pro10.png)
