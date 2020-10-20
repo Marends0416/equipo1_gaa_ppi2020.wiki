@@ -19,6 +19,7 @@ codigoUser INT UNSIGNED AUTO_INCREMENT NOT NULL,
     PRIMARY KEY (codigoUser)
 );
 
+
 CREATE TABLE material(
 codigoMat INT UNSIGNED AUTO_INCREMENT NOT NULL,
 categoria VARCHAR (25) NOT NULL,
@@ -27,6 +28,7 @@ imagen VARCHAR (100) NOT NULL,
 PRIMARY KEY (codigoMat)
 );
 
+
 CREATE TABLE ruta_ambiental(
 codigoR INT UNSIGNED AUTO_INCREMENT NOT NULL,
 nombre VARCHAR (25) NOT NULL,
@@ -34,6 +36,7 @@ imagen VARCHAR(100) NOT NULL,
 descripcion VARCHAR (25) NOT NULL,
 PRIMARY KEY (codigoR)
 );
+
 
 CREATE TABLE Navegar (
 codigoUser_Usuario INT UNSIGNED NOT NULL,
@@ -45,6 +48,7 @@ FOREIGN KEY (codigoMat_material) REFERENCES material (codigoMat),
 FOREIGN KEY (codigoR_ruta_ambiental) REFERENCES ruta_ambiental(codigoR)
 );
 
+
 CREATE TABLE consejo(
 codigo_co INT UNSIGNED NOT NULL,
 codigoMat_material INT UNSIGNED NOT NULL,
@@ -54,6 +58,8 @@ imagen VARCHAR(50) NOT NULL,
 PRIMARY KEY (codigo_co, codigoMat_material),
 FOREIGN KEY (codigoMat_material) REFERENCES material(codigoMat)
 );
+
+
 CREATE TABLE Pregunta(
 codigoPr INT UNSIGNED NOT NULL,
 codigoR_ruta_ambiental INT UNSIGNED NOT NULL,
@@ -64,6 +70,8 @@ respuesta VARCHAR(50) NOT NULL,
 PRIMARY KEY (codigoPr, codigoR_ruta_ambiental),
 FOREIGN KEY (codigoR_ruta_ambiental) REFERENCES ruta_ambiental (codigoR)
 );
+
+
 CREATE TABLE logro (
 codigoL INT UNSIGNED AUTO_INCREMENT NOT NULL,
     titulo VARCHAR(50) NOT NULL,
@@ -71,6 +79,8 @@ codigoL INT UNSIGNED AUTO_INCREMENT NOT NULL,
     imagen VARCHAR(50) NOT NULL,
     PRIMARY KEY (codigoL)
 );
+
+
 CREATE TABLE Pregunta_logro (
 codigoPr_Pregunta INT UNSIGNED NOT NULL,
 codigoL_logro INT UNSIGNED NOT NULL,
